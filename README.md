@@ -351,8 +351,8 @@ The current project includes:
 * User permission before web search
 * Tavily web search
 * Streamlit interface
-
-Self-correction is not currently included in this version.
+## DEMO VIDEO
+[Watch Demo VIDEO]<https://1drv.ms/v/c/753a35889f0fc55f/IQBw_lfTCTHRTINtu41fMJ6BAUtvp_0AaHyXerv_tVhaktg?e=lGgaDl>
 
 ## 14. Future Improvements
 
